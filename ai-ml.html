@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI &amp; Machine Learning — Abdul Basit</title>
+<meta name="description" content="Machine learning and deep learning projects by Abdul Basit — regression, classification, computer vision, NLP, and Transformers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html#top" class="nav-brand">Abdul Basit</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="ai-ml.html" class="active">AI &amp; ML</a>
+      <a href="android.html">Android</a>
+      <a href="index.html#repos">Repositories</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero page-hero" id="top">
+  <div class="wrap">
+    <div class="kicker">Artificial Intelligence &amp; Machine Learning</div>
+    <h1>AI &amp; <span class="accent">Machine Learning</span></h1>
+    <p class="lede">Two repositories: classical machine learning (regression, classification, feature engineering with scikit-learn and XGBoost) and deep learning (CNNs, RNN/LSTM, Transformers, and YOLO object detection). Projects are listed directly under the repository they live in.</p>
+    <div class="stat-row">
+      <div class="stat"><div class="num">6</div><div class="label">Classical ML Projects</div></div>
+      <div class="stat"><div class="num">9</div><div class="label">Deep Learning Projects</div></div>
+      <div class="stat"><div class="num">80–100%</div><div class="label">Accuracy / R² Range</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="ml-repo">
+  <div class="wrap">
+    <div class="eyebrow">Repository 01</div>
+    <h2>Classical Machine Learning</h2>
+    <p class="section-sub">Regression, classification, and feature engineering with scikit-learn and XGBoost — each notebook compares multiple models and reports evaluated results.</p>
+
+    <div class="repo-group">
+      <div class="repo-header">
+        <div>
+          <div class="repo-name"><span class="dot"></span>machine-learning-projects</div>
+          <p>6 end-to-end ML projects, each with a notebook, saved model, and README.</p>
+        </div>
+        <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [1]:</span><span class="fname">house-price-prediction/HousePriceModel.ipynb</span></div>
+        <div class="cell-body">
+          <h3>House Price Prediction</h3>
+          <p>Multiple linear regression on structural and amenity features, with a full scaling pipeline and a saved model for direct inference.</p>
+          <div class="badge-row">
+            <span class="badge">R² 0.82</span>
+            <span class="badge tag">Regression</span>
+            <span class="badge tag">scikit-learn</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/house-price-prediction" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [2]:</span><span class="fname">diabetes-prediction/DiabetesPrediction.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Diabetes Prediction</h3>
+          <p>Benchmarked Logistic Regression, Random Forest, and XGBoost on scaled vs. unscaled data with GridSearchCV tuning.</p>
+          <div class="badge-row">
+            <span class="badge">Accuracy 1.00 (RF/XGB)</span>
+            <span class="badge tag">Classification</span>
+            <span class="badge tag">GridSearchCV</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/diabetes-prediction" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [3]:</span><span class="fname">titanic-survival-prediction/*.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Titanic Survival Prediction</h3>
+          <p>Deep feature engineering (imputation, family-size features, encoding) with a Logistic Regression vs. XGBoost comparison.</p>
+          <div class="badge-row">
+            <span class="badge">Accuracy 0.83 (XGBoost)</span>
+            <span class="badge tag">Classification</span>
+            <span class="badge tag">Feature Engineering</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/titanic-survival-prediction" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [4]:</span><span class="fname">student-performance-prediction/PerformancePrediction.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Student Performance Prediction</h3>
+          <p>Regression on 10,000 rows of study habits and lifestyle factors, with coefficient-level interpretation of each feature.</p>
+          <div class="badge-row">
+            <span class="badge">R² 0.989</span>
+            <span class="badge tag">Regression</span>
+            <span class="badge tag">Feature Interpretation</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/student-performance-prediction" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [5]:</span><span class="fname">emotion-classification-nlp/*.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Multi-Label Emotion Classification — classical baseline</h3>
+          <p>Text classified into multiple simultaneous emotions using TF-IDF with SVM and Logistic Regression. See the deeper LSTM/BiLSTM comparison in the deep learning repository below.</p>
+          <div class="badge-row">
+            <span class="badge">89.7% (best model)</span>
+            <span class="badge tag">NLP</span>
+            <span class="badge tag">Multi-label</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/emotion-classification-nlp" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [6]:</span><span class="fname">spam-email-classification/spam-email-prediction.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Spam Email Classification</h3>
+          <p>TF-IDF text features with Naive Bayes and Random Forest to separate spam from legitimate email.</p>
+          <div class="badge-row">
+            <span class="badge">Accuracy 1.00 (RF)</span>
+            <span class="badge tag">NLP</span>
+            <span class="badge tag">Text Classification</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/machine-learning-projects/tree/main/spam-email-classification" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dl-repo">
+  <div class="wrap">
+    <div class="eyebrow">Repository 02</div>
+    <h2>Deep Learning &amp; NLP</h2>
+    <p class="section-sub">CNNs, recurrent networks, Transformers, and YOLO object detection — computer vision and NLP work, kept separate from the classical ML repository above.</p>
+
+    <div class="repo-group">
+      <div class="repo-header">
+        <div>
+          <div class="repo-name"><span class="dot"></span>deep-learning-projects</div>
+          <p>9 deep learning &amp; NLP projects — computer vision and text, each with its own README and dataset links.</p>
+        </div>
+        <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [1]:</span><span class="fname">waste-detection-yolov8/waste_detection_yolov8.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Waste Detection — YOLOv8</h3>
+          <p>Detects 7 waste categories (Paper, Plastic, Glass, Metal, Organic, Electronics, Miscellaneous). Merged two Kaggle datasets to fix an Electronics class-imbalance problem.</p>
+          <div class="callout"><strong>Start here, not from scratch:</strong> the merged/relabeled dataset is already published — <a href="https://www.kaggle.com/datasets/engrbasit62/garbage-dataset-plusyaml" target="_blank" rel="noopener">garbage-dataset-plusyaml on Kaggle</a>. Skip the merge step and train directly.</div>
+          <div class="badge-row">
+            <span class="badge">Object Detection</span>
+            <span class="badge tag">YOLOv8 / YOLOv12</span>
+            <span class="badge tag">Dataset Merging</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/waste-detection-yolov8" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [2]:</span><span class="fname">fire-smoke-detection-yolo/fire_smoke_detect_yolo.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Fire &amp; Smoke Detection — YOLO</h3>
+          <p>Object detection for fire and smoke, with a VGG-based classifier trained alongside for comparison.</p>
+          <div class="badge-row">
+            <span class="badge">Object Detection</span>
+            <span class="badge tag">YOLO</span>
+            <span class="badge tag">VGG</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/fire-smoke-detection-yolo" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [3]:</span><span class="fname">face-mask-detection-mobilenetv2/FaceMaskDetection.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Face Mask Detection — MobileNetV2</h3>
+          <p>Transfer learning on MobileNetV2 for RGB mask / no-mask classification, with a two-phase freeze-then-fine-tune training setup.</p>
+          <div class="badge-row">
+            <span class="badge">Image Classification</span>
+            <span class="badge tag">MobileNetV2</span>
+            <span class="badge tag">Transfer Learning</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/face-mask-detection-mobilenetv2" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [4]:</span><span class="fname">traffic-sign-classification-mobilenetv2/traffic_sign_detection.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Traffic Sign Classification — MobileNetV2</h3>
+          <p>MobileNetV2 transfer learning for traffic sign recognition, with a second run trained on augmented data to test robustness.</p>
+          <div class="badge-row">
+            <span class="badge">Image Classification</span>
+            <span class="badge tag">MobileNetV2</span>
+            <span class="badge tag">Data Augmentation</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/traffic-sign-classification-mobilenetv2" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [5]:</span><span class="fname">cost-of-living-tweets-rnn-lstm/*.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Cost-of-Living Tweets — RNN vs. LSTM</h3>
+          <p>Sequence models on cost-of-living tweets, comparing a plain RNN against an LSTM on the same preprocessing pipeline.</p>
+          <div class="badge-row">
+            <span class="badge">Text Classification</span>
+            <span class="badge tag">RNN</span>
+            <span class="badge tag">LSTM</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/cost-of-living-tweets-rnn-lstm" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [6]:</span><span class="fname">cost-of-living-tweets-roberta/RoBERTaCODE_final.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Cost-of-Living Tweets — RoBERTa Transformer</h3>
+          <p>Fine-tunes a pretrained RoBERTa transformer on the same tweet dataset, to compare against the RNN/LSTM baselines above.</p>
+          <div class="badge-row">
+            <span class="badge">Text Classification</span>
+            <span class="badge tag">Transformer</span>
+            <span class="badge tag">RoBERTa</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/cost-of-living-tweets-roberta" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [7]:</span><span class="fname">fake-news-detection/*.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Fake News Detection — ML &amp; DL</h3>
+          <p>Classical ML baselines benchmarked against an RNN model on the same TF-IDF/text pipeline.</p>
+          <div class="badge-row">
+            <span class="badge">Text Classification</span>
+            <span class="badge tag">RNN</span>
+            <span class="badge tag">TF-IDF</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/fake-news-detection" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [8]:</span><span class="fname">multi-label-emotion-classification/Emotion_prediction_logreg_Lstm_svm_bilstm.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Emotion Classification — LogReg, SVM, LSTM, BiLSTM</h3>
+          <p>Four-way model comparison on the same emotion-labeled text: two classical models against LSTM and BiLSTM.</p>
+          <div class="badge-row">
+            <span class="badge">Text Classification</span>
+            <span class="badge tag">LSTM</span>
+            <span class="badge tag">BiLSTM</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/multi-label-emotion-classification" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cell">
+        <div class="cell-head"><span class="exec">In [9]:</span><span class="fname">essay-scoring-asap2-xgboost/XGB_TFIDF_ASAP2_sourcetexts.ipynb</span></div>
+        <div class="cell-body">
+          <h3>Automated Essay Scoring — ASAP 2.0</h3>
+          <p>TF-IDF feature extraction with XGBoost on the ASAP 2.0 source-texts dataset.</p>
+          <div class="badge-row">
+            <span class="badge">Text Regression</span>
+            <span class="badge tag">TF-IDF</span>
+            <span class="badge tag">XGBoost</span>
+          </div>
+          <div class="cell-foot">
+            <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects/tree/main/essay-scoring-asap2-xgboost" target="_blank" rel="noopener">Open notebook →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="study-resources">
+  <div class="wrap">
+    <div class="eyebrow">Study Resources</div>
+    <h2>Learn alongside me</h2>
+    <p class="section-sub">Beyond the finished projects above, these two repositories are written as study guides — the notes and hands-on code I used to learn NLP and deep learning, kept public so anyone else can learn from them too.</p>
+
+    <div class="study-card">
+      <h3>deep-learning-journey</h3>
+      <p>My working notes and hands-on notebooks from learning deep learning — the same repository the 9 projects above grew out of. Includes the dataset-merge reasoning behind Waste Detection and the model-comparison approach used across the RNN/LSTM, Transformer, and CNN projects, so you can follow the "why," not just the finished code.</p>
+      <div class="study-topics">
+        <span class="topic-chip">CNNs &amp; Transfer Learning</span>
+        <span class="topic-chip">RNN / LSTM / BiLSTM</span>
+        <span class="topic-chip">Transformers (RoBERTa)</span>
+        <span class="topic-chip">YOLO Object Detection</span>
+        <span class="topic-chip">Dataset Merging &amp; Cleaning</span>
+      </div>
+      <a class="cell-link" href="https://github.com/basit-afridi62/deep-learning-projects" target="_blank" rel="noopener">Browse the repository →</a>
+    </div>
+
+    <div class="study-card">
+      <h3>nlp-nltk-python</h3>
+      <p>A ground-up NLP study guide built with NLTK — the fundamentals behind every text project above, from raw tokenization through to a working text classifier.</p>
+      <div class="study-topics">
+        <span class="topic-chip">Tokenization &amp; Stopwords</span>
+        <span class="topic-chip">Stemming &amp; Lemmatization</span>
+        <span class="topic-chip">POS Tagging &amp; NER</span>
+        <span class="topic-chip">WordNet &amp; Corpora</span>
+        <span class="topic-chip">Text Classification</span>
+      </div>
+      <a class="cell-link" href="https://github.com/basit-afridi62/nlp-nltk-python" target="_blank" rel="noopener">Browse the repository →</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Get in touch</h2>
+    <div class="contact-links">
+      <a href="https://github.com/basit-afridi62" target="_blank" rel="noopener">GitHub — basit-afridi62</a>
+      <a href="mailto:engr.abbasit62@gmail.com">engr.abbasit62@gmail.com</a>
+      <a href="https://www.linkedin.com/in/abdul-basit-ai62" target="_blank" rel="noopener">LinkedIn — abdul-basit-ai62</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
